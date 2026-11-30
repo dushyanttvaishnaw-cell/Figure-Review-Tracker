@@ -1,4 +1,5 @@
 """Checks that compare a submitted figure with its source data."""
+import math
 import re
 from dataclasses import dataclass, field
 
@@ -36,7 +37,7 @@ def compare_values(plotted, source, keys, values, decimals, row_label=None):
         seen.add(k)
         for v in values:
             a, b = float(row[v]), float(src[k][v])
-            if abs(a - b) > tol:
+            if not math.isclose(a, b, rel_tol=1e-9, abs_tol=tol):  # rel_tol absorbs float noise on very large values
                 out.append(Finding("value_mismatch", "blocker",
                                    f"{label}: the chart shows {v} = {a:g}, but the source file has {b:g}.",
                                    f"Which value is correct for {label}: {a:g} (chart) or {b:g} (source)?",

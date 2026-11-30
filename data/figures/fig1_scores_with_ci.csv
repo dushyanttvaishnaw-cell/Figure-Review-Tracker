@@ -1,16 +1,16 @@
 model,benchmark,score_pct,ci_low_pct,ci_high_pct,model_version
 GPT-5 (high),GPQA Diamond,86.2,82.1,90.2,gpt-5-2025-08-07_high
 Claude Sonnet 4.5 (32K),GPQA Diamond,81.7,76.3,87.1,claude-sonnet-4-5-20250929_32K
-Qwen3-Max,GPQA Diamond,72.6,67.2,78.0,qwen3-max-2025-09-23
-DeepSeek-R1 (May 2025),GPQA Diamond,76.3,71.6,81.0,DeepSeek-R1-0528
+Qwen3-Max,GPQA Diamond,72.6,67.2,78,qwen3-max-2025-09-23
+DeepSeek-R1 (May 2025),GPQA Diamond,76.3,71.6,81,DeepSeek-R1-0528
 Grok 3 Mini (high),GPQA Diamond,75.5,70.1,80.9,grok-3-mini-beta_high
 GPT-5 (high),MATH Level 5,98.1,97.5,98.8,gpt-5-2025-08-07_high
 Claude Sonnet 4.5 (32K),MATH Level 5,97.7,96.9,98.5,claude-sonnet-4-5-20250929_32K
-Qwen3-Max,MATH Level 5,97.1,96.3,98.0,qwen3-max-2025-09-23
+Qwen3-Max,MATH Level 5,97.1,96.3,98,qwen3-max-2025-09-23
 DeepSeek-R1 (May 2025),MATH Level 5,96.6,95.8,97.5,DeepSeek-R1-0528
 Grok 3 Mini (high),MATH Level 5,88.1,86.3,89.8,grok-3-mini-beta_high
 GPT-5 (high),OTIS Mock AIME,91.4,84.2,98.6,gpt-5-2025-08-07_high
 Claude Sonnet 4.5 (32K),OTIS Mock AIME,77.8,65.5,90.1,claude-sonnet-4-5-20250929_32K
 Qwen3-Max,OTIS Mock AIME,73.3,61.7,84.9,qwen3-max-2025-09-23
-DeepSeek-R1 (May 2025),OTIS Mock AIME,66.4,56.8,76.0,DeepSeek-R1-0528
+DeepSeek-R1 (May 2025),OTIS Mock AIME,66.4,56.8,76,DeepSeek-R1-0528
 Grok 3 Mini (high),OTIS Mock AIME,77.8,65.5,90.1,grok-3-mini-beta_high
