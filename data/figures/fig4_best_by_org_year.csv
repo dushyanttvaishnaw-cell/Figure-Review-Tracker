@@ -1,0 +1,22 @@
+organization,year,best_score_pct
+OpenAI,2024,76.8
+OpenAI,2025,91.4
+OpenAI,2026,96.8
+Google DeepMind,2024,57.2
+Google DeepMind,2025,92.6
+Google DeepMind,2026,96.8
+Anthropic,2024,55.3
+Anthropic,2025,86.1
+Anthropic,2026,96.0
+xAI,2024,53.8
+xAI,2025,87.0
+xAI,2026,94.0
+Alibaba,2024,49.2
+Alibaba,2025,80.0
+Alibaba,2026,94.0
+DeepSeek,2024,56.5
+DeepSeek,2025,83.4
+DeepSeek,2026,93.2
+Meta AI,2024,50.9
+Meta AI,2025,67.0
+Meta AI,2026,89.8

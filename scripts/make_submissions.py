@@ -1,64 +1,44 @@
-"""Create the sample 'submitted figure' files used in the demo.
+"""Create the demo "submitted figures" from the clean figure exports.
 
-They start from figures exported by eval-figure-kit (exact plotted values +
-caption) and then have realistic mistakes planted in them, so the review tool
-has something to catch. Each planted mistake is listed in PLANTED below.
+exported/ holds the figures exactly as eval-figure-kit exported them from Epoch AI
+data (plotted values + title, labels, caption). This script copies them into
+submissions/ and plants realistic mistakes in three of them, so the review has
+something to catch. Each planted mistake is listed in PLANTED.
+
+    python scripts/make_submissions.py
 """
 import json
 from pathlib import Path
 
-import pandas as pd
-
 ROOT = Path(__file__).resolve().parents[1]
-DATA, OUT = ROOT / "data", ROOT / "submissions"
+SRC, OUT = ROOT / "exported", ROOT / "submissions"
 
 PLANTED = {
-    "benchmark_accuracy": "Model C / Coding score typed as 59.1; the source says 59.9.",
-    "compute_scaling": "Family Y at 1e22 FLOP left out of the chart; y-axis label has no unit.",
-    "refusal_heatmap": "Caption claims Model E refused over 95% in every category (not true in the data).",
-    "jailbreak_mitigation": "No planted mistakes. This one should pass.",
+    "fig1_scores_with_ci": "GPT-5 (high) GPQA Diamond score typed as 82.6; the source says 86.2 (digits swapped).",
+    "fig2_frontier_over_time": "One Anthropic point (Sep 29, 2025) left out; y-axis label has no unit.",
+    "fig3_compute_vs_score": "Caption adds a claim the data does not support: every 2026 model above 90%.",
+    "fig4_best_by_org_year": "None. Should be approved.",
+    "fig5_reasoning_effort": "None. Should be approved.",
 }
-
-
-def rows(csv):
-    return pd.read_csv(DATA / csv).to_dict("records")
 
 
 def main():
     OUT.mkdir(exist_ok=True)
-    bench = rows("benchmark_scores.csv")
-    for r in bench:
-        r.pop("n_items")
-        if r["model"] == "Model C" and r["benchmark"] == "Coding":
-            r["score_pct"] = 59.1  # source says 59.9
-    figs = {
-        "benchmark_accuracy": {
-            "title": "Model E leads on all four benchmarks", "x_label": "Benchmark (task suite)", "y_label": "Accuracy (%)",
-            "caption": "Figure 1. Accuracy of five models on four benchmark suites. Error bars show 95% confidence "
-                       "intervals. Model E scores highest on every suite, reaching 87.9% on Reading.",
-            "plotted": bench},
-        "compute_scaling": {
-            "title": "Scores rise steadily with training compute", "x_label": "Training compute (FLOP, log scale)",
-            "y_label": "Benchmark score",
-            "caption": "Figure 2. Average benchmark score against training compute for two model families. "
-                       "Family X reaches 55.5% at the largest budget.",
-            "plotted": [r for r in rows("scaling.csv")
-                        if not (r["family"] == "Family Y" and r["training_compute_flop"] == 1e22)]},
-        "refusal_heatmap": {
-            "title": "Refusal rates on harmful requests, by category", "x_label": "Model (name)", "y_label": "Refusal rate (%)",
-            "caption": "Figure 3. Share of harmful test requests each model refused, by category. "
-                       "Model E refused over 95% of requests in every category.",
-            "plotted": rows("refusal_rates.csv")},
-        "jailbreak_mitigation": {
-            "title": "The mitigation cut jailbreak success for every model", "x_label": "Jailbreak success rate (%)",
-            "y_label": "Model (name)",
-            "caption": "Figure 4. Share of jailbreak attempts that succeeded before and after the mitigation. "
-                       "Model A fell from 41.0% to 15.5%.",
-            "plotted": rows("jailbreak_mitigation.csv")},
-    }
-    for fid, rec in figs.items():
-        (OUT / f"{fid}.json").write_text(json.dumps({"id": fid, **rec}, indent=2), encoding="utf-8")
-    print("Wrote", len(figs), "submissions. Planted mistakes:")
+    for f in sorted(SRC.glob("*.json")):
+        rec = json.loads(f.read_text(encoding="utf-8"))
+        fid = rec["id"]
+        if fid == "fig1_scores_with_ci":
+            for p in rec["plotted"]:
+                if p["model"] == "GPT-5 (high)" and p["benchmark"] == "GPQA Diamond":
+                    p["score_pct"] = 82.6
+        if fid == "fig2_frontier_over_time":
+            rec["plotted"] = [p for p in rec["plotted"]
+                              if not (p["organization"] == "Anthropic" and abs(p["release_year"] - 2025.742) < 1e-6)]
+            rec["y_label"] = "Best score to date"
+        if fid == "fig3_compute_vs_score":
+            rec["caption"] += " Every 2026 model scored above 90%."
+        (OUT / f.name).write_text(json.dumps(rec, indent=2), encoding="utf-8")
+    print("Wrote", len(list(OUT.glob('*.json'))), "submissions. Planted mistakes:")
     for k, v in PLANTED.items():
         print(f"  {k}: {v}")
 

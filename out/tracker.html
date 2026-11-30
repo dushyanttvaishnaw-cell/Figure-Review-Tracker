@@ -17,21 +17,24 @@ li.blocker b{color:var(--bad)} li.question b{color:var(--warn)} li.note b{color:
 .pill.approved{background:var(--ok)} .pill.waiting_on_answer{background:var(--warn)} .pill.needs_changes{background:var(--bad)}
 .flag{display:block;color:var(--bad);font-size:.75rem}
 </style></head><body>
-<h1>Model Evaluation Report (example): figure tracker</h1><p class="sub">Checked against source data on November 25, 2026.</p>
-<div class="cards"><div class="card"><b>4</b>figures</div><div class="card"><b>1</b>approved</div>
+<h1>AI Benchmark Progress Report: figure tracker</h1><p class="sub">Checked against source data on November 30, 2026.</p>
+<div class="cards"><div class="card"><b>5</b>figures</div><div class="card"><b>2</b>approved</div>
 <div class="card"><b>0</b>waiting on answer</div><div class="card"><b>3</b>need changes</div>
 <div class="card"><b>3</b>need follow-up</div></div>
 <div class="wrap"><table><thead><tr><th>#</th><th>Figure</th><th>Owner</th><th>Status</th><th>Due</th><th>Last contact</th><th>Issues</th></tr></thead>
-<tbody><tr><td class="num">1</td><td><b>Model E leads on all four benchmarks</b><br><code>benchmark_accuracy</code></td>
-<td>Priya N.</td><td><span class="pill needs_changes">needs changes</span></td><td class="num">2026-12-02</td>
-<td class="num">5d <span class="flag">No reply in 5 days</span></td><td class="num">1</td></tr>
-<tr class="detail"><td></td><td colspan="6"><ul><li class="blocker"><b>blocker</b> Model C, Coding: the chart shows score_pct = 59.1, but the source file has 59.9.</li></ul></td></tr><tr><td class="num">2</td><td><b>Scores rise steadily with training compute</b><br><code>compute_scaling</code></td>
-<td>Sam K.</td><td><span class="pill needs_changes">needs changes</span></td><td class="num">2026-11-27</td>
-<td class="num">1d <span class="flag">Due Nov 27</span></td><td class="num">2</td></tr>
-<tr class="detail"><td></td><td colspan="6"><ul><li class="blocker"><b>blocker</b> The source file has Family Y, 1e+22, but it is not in the chart.</li><li class="question"><b>question</b> The y label &quot;Benchmark score&quot; has no unit.</li></ul></td></tr><tr><td class="num">3</td><td><b>Refusal rates on harmful requests, by category</b><br><code>refusal_heatmap</code></td>
+<tbody><tr><td class="num">1</td><td><b>GPT-5 (high) scores highest of these five models on all three tests</b><br><code>fig1_scores_with_ci</code></td>
 <td>Priya N.</td><td><span class="pill needs_changes">needs changes</span></td><td class="num">2026-12-04</td>
-<td class="num">7d <span class="flag">No reply in 7 days</span></td><td class="num">2</td></tr>
-<tr class="detail"><td></td><td colspan="6"><ul><li class="blocker"><b>blocker</b> The claim &quot;Model E refused over 95% of requests in every category&quot; does not hold in the data (4 of 5 values are at or below 95, lowest is 77.6).</li><li class="question"><b>question</b> The caption quotes 95%, which does not match any value in the source data.</li></ul></td></tr><tr><td class="num">4</td><td><b>The mitigation cut jailbreak success for every model</b><br><code>jailbreak_mitigation</code></td>
-<td>Alex R.</td><td><span class="pill approved">approved</span></td><td class="num">2026-12-06</td>
+<td class="num">6d <span class="flag">No reply in 6 days</span></td><td class="num">1</td></tr>
+<tr class="detail"><td></td><td colspan="6"><ul><li class="blocker"><b>blocker</b> GPT-5 (high), GPQA Diamond: the chart shows score_pct = 82.6, but the source file has 86.2.</li></ul></td></tr><tr><td class="num">2</td><td><b>Five labs&#x27; best GPQA Diamond scores ended 2026 within 4 points</b><br><code>fig2_frontier_over_time</code></td>
+<td>Sam K.</td><td><span class="pill needs_changes">needs changes</span></td><td class="num">2026-12-01</td>
+<td class="num">3d <span class="flag">No reply in 3 days</span></td><td class="num">2</td></tr>
+<tr class="detail"><td></td><td colspan="6"><ul><li class="blocker"><b>blocker</b> The source file has Anthropic (2025-09-29), but it is not in the chart.</li><li class="question"><b>question</b> The y label &quot;Best score to date&quot; has no unit.</li></ul></td></tr><tr><td class="num">3</td><td><b>At the same training compute, newer models score higher</b><br><code>fig3_compute_vs_score</code></td>
+<td>Priya N.</td><td><span class="pill needs_changes">needs changes</span></td><td class="num">2026-12-04</td>
+<td class="num">10d <span class="flag">No reply in 10 days</span></td><td class="num">2</td></tr>
+<tr class="detail"><td></td><td colspan="6"><ul><li class="blocker"><b>blocker</b> The claim &quot;Every 2026 model scored above 90%&quot; does not hold in the data (6 of 14 values are at or below 90, lowest is 85.4).</li><li class="question"><b>question</b> The caption quotes 90%, which does not match any value in the source data.</li></ul></td></tr><tr><td class="num">4</td><td><b>Every company&#x27;s best GPQA Diamond score rose each year</b><br><code>fig4_best_by_org_year</code></td>
+<td>Alex R.</td><td><span class="pill approved">approved</span></td><td class="num">2026-12-08</td>
+<td class="num">3d </td><td class="num">0</td></tr>
+<tr class="detail"><td></td><td colspan="6"><ul><li class="ok">All checks passed.</li></ul></td></tr><tr><td class="num">5</td><td><b>More reasoning raised AIME scores by 14 to 62 points</b><br><code>fig5_reasoning_effort</code></td>
+<td>Alex R.</td><td><span class="pill approved">approved</span></td><td class="num">2026-12-08</td>
 <td class="num">2d </td><td class="num">0</td></tr>
 <tr class="detail"><td></td><td colspan="6"><ul><li class="ok">All checks passed.</li></ul></td></tr></tbody></table></div></body></html>

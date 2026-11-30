@@ -1,0 +1,62 @@
+{
+  "id": "fig5_reasoning_effort",
+  "type": "dumbbell",
+  "number": 5,
+  "title": "More reasoning raised AIME scores by 14 to 62 points",
+  "caption": "Figure 5. Each row is one model run at its lowest reasoning setting (\"none\" or \"minimal\") and its highest (\"high\", \"xhigh\" or \"max\"), for the 10 most recently released models Epoch AI tested both ways.",
+  "x_label": "OTIS Mock AIME accuracy (%)",
+  "y_label": "Model (Epoch AI model version)",
+  "source_file": "data/figures/fig5_reasoning_effort.csv",
+  "plotted": [
+    {
+      "model": "gpt-5.4-mini-2026-03-17",
+      "low_effort_pct": 26.7,
+      "high_effort_pct": 88.9
+    },
+    {
+      "model": "gpt-5.6-luna",
+      "low_effort_pct": 40.0,
+      "high_effort_pct": 98.3
+    },
+    {
+      "model": "glm-5.2",
+      "low_effort_pct": 28.9,
+      "high_effort_pct": 86.4
+    },
+    {
+      "model": "deepseek-v4-pro",
+      "low_effort_pct": 46.7,
+      "high_effort_pct": 96.7
+    },
+    {
+      "model": "gpt-5.6-terra",
+      "low_effort_pct": 53.3,
+      "high_effort_pct": 99.7
+    },
+    {
+      "model": "gpt-5.6-sol",
+      "low_effort_pct": 68.9,
+      "high_effort_pct": 100.0
+    },
+    {
+      "model": "gemini-3.5-flash-lite",
+      "low_effort_pct": 51.1,
+      "high_effort_pct": 71.1
+    },
+    {
+      "model": "gemini-3.5-flash",
+      "low_effort_pct": 80.0,
+      "high_effort_pct": 95.6
+    },
+    {
+      "model": "gemini-3.6-flash",
+      "low_effort_pct": 80.0,
+      "high_effort_pct": 94.2
+    },
+    {
+      "model": "claude-opus-4-8",
+      "low_effort_pct": 84.4,
+      "high_effort_pct": 98.3
+    }
+  ]
+}

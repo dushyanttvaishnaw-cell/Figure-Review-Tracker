@@ -1,0 +1,504 @@
+{
+  "id": "fig3_compute_vs_score",
+  "type": "scatter",
+  "number": 3,
+  "title": "At the same training compute, newer models score higher",
+  "caption": "Figure 3. Each point is one model with a published training-compute estimate (82 models), showing its best GPQA Diamond score across reasoning settings. Compute figures are Epoch AI's estimates, and Epoch marks some of them as speculative. Every 2026 model scored above 90%.",
+  "x_label": "Training compute (FLOP, log scale)",
+  "y_label": "GPQA Diamond accuracy (%)",
+  "source_file": "data/figures/fig3_compute_vs_score.csv",
+  "plotted": [
+    {
+      "training_compute_flop": 6.1e+23,
+      "release_year": "2023",
+      "score_pct": 14.7,
+      "base_model": "Yi-34B-Chat"
+    },
+    {
+      "training_compute_flop": 7.74e+23,
+      "release_year": "2023",
+      "score_pct": 30.6,
+      "base_model": "Mixtral-8x7B-Instruct-v0.1"
+    },
+    {
+      "training_compute_flop": 7.74e+23,
+      "release_year": "2023",
+      "score_pct": 29.8,
+      "base_model": "open-mixtral-8x7b"
+    },
+    {
+      "training_compute_flop": 8.04e+23,
+      "release_year": "2023",
+      "score_pct": 24.6,
+      "base_model": "deepseek-llm-67b-chat"
+    },
+    {
+      "training_compute_flop": 8.1e+23,
+      "release_year": "2023",
+      "score_pct": 26.3,
+      "base_model": "Llama-2-70b-chat-hf"
+    },
+    {
+      "training_compute_flop": 3.866e+24,
+      "release_year": "2023",
+      "score_pct": 34.7,
+      "base_model": "claude-2.0"
+    },
+    {
+      "training_compute_flop": 2.1e+25,
+      "release_year": "2023",
+      "score_pct": 30.6,
+      "base_model": "gpt-4-0613"
+    },
+    {
+      "training_compute_flop": 2.1e+25,
+      "release_year": "2023",
+      "score_pct": 35.7,
+      "base_model": "gpt-4-0314"
+    },
+    {
+      "training_compute_flop": 4.019e+20,
+      "release_year": "2024",
+      "score_pct": 33.9,
+      "base_model": "Eurus-2-7B-PRIME"
+    },
+    {
+      "training_compute_flop": 6.642e+22,
+      "release_year": "2024",
+      "score_pct": 23.9,
+      "base_model": "Llama-3.2-1B-Instruct"
+    },
+    {
+      "training_compute_flop": 4.032e+23,
+      "release_year": "2024",
+      "score_pct": 27.6,
+      "base_model": "Phi-3-medium-128k-instruct"
+    },
+    {
+      "training_compute_flop": 4.32e+23,
+      "release_year": "2024",
+      "score_pct": 27.5,
+      "base_model": "gemma-2-9b-it"
+    },
+    {
+      "training_compute_flop": 7.2e+23,
+      "release_year": "2024",
+      "score_pct": 26.1,
+      "base_model": "Meta-Llama-3-8B-Instruct"
+    },
+    {
+      "training_compute_flop": 7.344e+23,
+      "release_year": "2024",
+      "score_pct": 32.0,
+      "base_model": "Yi-1.5-34B-Chat"
+    },
+    {
+      "training_compute_flop": 8.219e+23,
+      "release_year": "2024",
+      "score_pct": 35.5,
+      "base_model": "qwen2.5-7b-instruct"
+    },
+    {
+      "training_compute_flop": 9.32e+23,
+      "release_year": "2024",
+      "score_pct": 56.1,
+      "base_model": "phi-4"
+    },
+    {
+      "training_compute_flop": 1.224e+24,
+      "release_year": "2024",
+      "score_pct": 27.0,
+      "base_model": "Llama-3.1-8B-Instruct"
+    },
+    {
+      "training_compute_flop": 1.3e+24,
+      "release_year": "2024",
+      "score_pct": 28.8,
+      "base_model": "qwen1.5-72b-chat"
+    },
+    {
+      "training_compute_flop": 2.106e+24,
+      "release_year": "2024",
+      "score_pct": 36.5,
+      "base_model": "gemma-2-27b-it"
+    },
+    {
+      "training_compute_flop": 2.34e+24,
+      "release_year": "2024",
+      "score_pct": 34.1,
+      "base_model": "open-mixtral-8x22b"
+    },
+    {
+      "training_compute_flop": 2.6e+24,
+      "release_year": "2024",
+      "score_pct": 32.9,
+      "base_model": "dbrx-instruct"
+    },
+    {
+      "training_compute_flop": 3.02e+24,
+      "release_year": "2024",
+      "score_pct": 40.8,
+      "base_model": "qwen2-72b-instruct"
+    },
+    {
+      "training_compute_flop": 3.3e+24,
+      "release_year": "2024",
+      "score_pct": 56.5,
+      "base_model": "DeepSeek-V3"
+    },
+    {
+      "training_compute_flop": 3.51e+24,
+      "release_year": "2024",
+      "score_pct": 46.1,
+      "base_model": "qwen2.5-32b-instruct"
+    },
+    {
+      "training_compute_flop": 6.865e+24,
+      "release_year": "2024",
+      "score_pct": 47.4,
+      "base_model": "Llama-3.3-70B-Instruct"
+    },
+    {
+      "training_compute_flop": 7.8e+24,
+      "release_year": "2024",
+      "score_pct": 49.2,
+      "base_model": "qwen2.5-72b-instruct"
+    },
+    {
+      "training_compute_flop": 7.861e+24,
+      "release_year": "2024",
+      "score_pct": 40.6,
+      "base_model": "Meta-Llama-3-70B-Instruct"
+    },
+    {
+      "training_compute_flop": 7.929e+24,
+      "release_year": "2024",
+      "score_pct": 44.2,
+      "base_model": "Llama-3.1-70B-Instruct"
+    },
+    {
+      "training_compute_flop": 2.7e+25,
+      "release_year": "2024",
+      "score_pct": 54.0,
+      "base_model": "claude-3-5-sonnet-20240620"
+    },
+    {
+      "training_compute_flop": 2.9599999999999996e+25,
+      "release_year": "2024",
+      "score_pct": 53.8,
+      "base_model": "grok-2-1212"
+    },
+    {
+      "training_compute_flop": 3.8e+25,
+      "release_year": "2024",
+      "score_pct": 50.9,
+      "base_model": "Llama-3.1-405B-Instruct"
+    },
+    {
+      "training_compute_flop": 1.2e+22,
+      "release_year": "2025",
+      "score_pct": 20.0,
+      "base_model": "gemma-3-1b-it"
+    },
+    {
+      "training_compute_flop": 9.6e+22,
+      "release_year": "2025",
+      "score_pct": 23.2,
+      "base_model": "gemma-3-4b-it"
+    },
+    {
+      "training_compute_flop": 3.672e+23,
+      "release_year": "2025",
+      "score_pct": 38.0,
+      "base_model": "qwen3-1.7b"
+    },
+    {
+      "training_compute_flop": 5.49e+23,
+      "release_year": "2025",
+      "score_pct": 60.8,
+      "base_model": "gpt-oss-20b"
+    },
+    {
+      "training_compute_flop": 6.48e+23,
+      "release_year": "2025",
+      "score_pct": 70.1,
+      "base_model": "qwen3-30b-a3b-thinking-2507"
+    },
+    {
+      "training_compute_flop": 6.48e+23,
+      "release_year": "2025",
+      "score_pct": 55.6,
+      "base_model": "qwen3-30b-a3b-instruct-2507"
+    },
+    {
+      "training_compute_flop": 6.48e+23,
+      "release_year": "2025",
+      "score_pct": 61.7,
+      "base_model": "Qwen3-30B-A3B"
+    },
+    {
+      "training_compute_flop": 8.64e+23,
+      "release_year": "2025",
+      "score_pct": 52.3,
+      "base_model": "qwen3-4b"
+    },
+    {
+      "training_compute_flop": 8.64e+23,
+      "release_year": "2025",
+      "score_pct": 39.5,
+      "base_model": "gemma-3-12b-it"
+    },
+    {
+      "training_compute_flop": 1.152e+24,
+      "release_year": "2025",
+      "score_pct": 47.3,
+      "base_model": "mistral-small-3-2501"
+    },
+    {
+      "training_compute_flop": 1.152e+24,
+      "release_year": "2025",
+      "score_pct": 45.3,
+      "base_model": "mistral-small-2501"
+    },
+    {
+      "training_compute_flop": 1.771e+24,
+      "release_year": "2025",
+      "score_pct": 56.8,
+      "base_model": "qwen3-8b"
+    },
+    {
+      "training_compute_flop": 2.244e+24,
+      "release_year": "2025",
+      "score_pct": 67.0,
+      "base_model": "Llama-4-Maverick-17B-128E-Instruct-FP8"
+    },
+    {
+      "training_compute_flop": 2.268e+24,
+      "release_year": "2025",
+      "score_pct": 47.7,
+      "base_model": "gemma-3-27b-it"
+    },
+    {
+      "training_compute_flop": 3.197e+24,
+      "release_year": "2025",
+      "score_pct": 63.8,
+      "base_model": "qwen3-14b"
+    },
+    {
+      "training_compute_flop": 3.3e+24,
+      "release_year": "2025",
+      "score_pct": 76.3,
+      "base_model": "DeepSeek-R1-0528"
+    },
+    {
+      "training_compute_flop": 3.3e+24,
+      "release_year": "2025",
+      "score_pct": 71.7,
+      "base_model": "DeepSeek-R1"
+    },
+    {
+      "training_compute_flop": 3.3e+24,
+      "release_year": "2025",
+      "score_pct": 67.6,
+      "base_model": "DeepSeek-V3-0324"
+    },
+    {
+      "training_compute_flop": 3.51e+24,
+      "release_year": "2025",
+      "score_pct": 65.3,
+      "base_model": "QwQ-32B"
+    },
+    {
+      "training_compute_flop": 4.08e+24,
+      "release_year": "2025",
+      "score_pct": 51.8,
+      "base_model": "Llama-4-Scout-17B-16E-Instruct"
+    },
+    {
+      "training_compute_flop": 4.1999999999999997e+24,
+      "release_year": "2025",
+      "score_pct": 84.2,
+      "base_model": "kimi-k2-thinking-turbo"
+    },
+    {
+      "training_compute_flop": 4.1999999999999997e+24,
+      "release_year": "2025",
+      "score_pct": 83.4,
+      "base_model": "deepseek-reasoner"
+    },
+    {
+      "training_compute_flop": 4.1999999999999997e+24,
+      "release_year": "2025",
+      "score_pct": 71.2,
+      "base_model": "deepseek-chat"
+    },
+    {
+      "training_compute_flop": 4.42e+24,
+      "release_year": "2025",
+      "score_pct": 83.3,
+      "base_model": "glm-4.7"
+    },
+    {
+      "training_compute_flop": 4.752e+24,
+      "release_year": "2025",
+      "score_pct": 80.0,
+      "base_model": "Qwen3-235B-A22B-Thinking-2507"
+    },
+    {
+      "training_compute_flop": 4.752e+24,
+      "release_year": "2025",
+      "score_pct": 70.7,
+      "base_model": "qwen3-235b-a22b"
+    },
+    {
+      "training_compute_flop": 4.94e+24,
+      "release_year": "2025",
+      "score_pct": 75.8,
+      "base_model": "openai/gpt-oss-120b"
+    },
+    {
+      "training_compute_flop": 7.085e+24,
+      "release_year": "2025",
+      "score_pct": 65.7,
+      "base_model": "Qwen3-32B"
+    },
+    {
+      "training_compute_flop": 1.512e+25,
+      "release_year": "2025",
+      "score_pct": 72.6,
+      "base_model": "qwen3-max-2025-09-23"
+    },
+    {
+      "training_compute_flop": 3.3499999999999998e+25,
+      "release_year": "2025",
+      "score_pct": 79.7,
+      "base_model": "claude-3-7-sonnet-20250219_64K"
+    },
+    {
+      "training_compute_flop": 3.3499999999999998e+25,
+      "release_year": "2025",
+      "score_pct": 76.8,
+      "base_model": "claude-3-7-sonnet-20250219_16K"
+    },
+    {
+      "training_compute_flop": 3.3499999999999998e+25,
+      "release_year": "2025",
+      "score_pct": 66.0,
+      "base_model": "claude-3-7-sonnet-20250219"
+    },
+    {
+      "training_compute_flop": 3.3499999999999998e+25,
+      "release_year": "2025",
+      "score_pct": 76.8,
+      "base_model": "claude-3-7-sonnet-20250219_32K"
+    },
+    {
+      "training_compute_flop": 6.6e+25,
+      "release_year": "2025",
+      "score_pct": 86.2,
+      "base_model": "gpt-5-2025-08-07"
+    },
+    {
+      "training_compute_flop": 3.5000000000000006e+26,
+      "release_year": "2025",
+      "score_pct": 75.8,
+      "base_model": "grok-3-beta"
+    },
+    {
+      "training_compute_flop": 3.8e+26,
+      "release_year": "2025",
+      "score_pct": 68.7,
+      "base_model": "gpt-4.5-preview-2025-02-27"
+    },
+    {
+      "training_compute_flop": 5e+26,
+      "release_year": "2025",
+      "score_pct": 87.0,
+      "base_model": "grok-4-0709"
+    },
+    {
+      "training_compute_flop": 2.496e+24,
+      "release_year": "2026",
+      "score_pct": 91.0,
+      "base_model": "deepseek-v4-flash-0731"
+    },
+    {
+      "training_compute_flop": 3.24e+24,
+      "release_year": "2026",
+      "score_pct": 90.1,
+      "base_model": "glm-5.3-flash"
+    },
+    {
+      "training_compute_flop": 4.32e+24,
+      "release_year": "2026",
+      "score_pct": 89.8,
+      "base_model": "deepseek-v4.1-flash"
+    },
+    {
+      "training_compute_flop": 5.8e+24,
+      "release_year": "2026",
+      "score_pct": 87.6,
+      "base_model": "fireworks/kimi-k2p5"
+    },
+    {
+      "training_compute_flop": 6.6e+24,
+      "release_year": "2026",
+      "score_pct": 85.4,
+      "base_model": "nemotron-3-ultra"
+    },
+    {
+      "training_compute_flop": 6.84e+24,
+      "release_year": "2026",
+      "score_pct": 87.8,
+      "base_model": "glm-5"
+    },
+    {
+      "training_compute_flop": 9.702e+24,
+      "release_year": "2026",
+      "score_pct": 90.9,
+      "base_model": "deepseek-v4-pro"
+    },
+    {
+      "training_compute_flop": 9.702e+24,
+      "release_year": "2026",
+      "score_pct": 91.7,
+      "base_model": "deepseek-v4-pro-0813"
+    },
+    {
+      "training_compute_flop": 1.1e+25,
+      "release_year": "2026",
+      "score_pct": 88.3,
+      "base_model": "Inkling"
+    },
+    {
+      "training_compute_flop": 1.2399999999999998e+25,
+      "release_year": "2026",
+      "score_pct": 88.1,
+      "base_model": "mistral-large-4-0"
+    },
+    {
+      "training_compute_flop": 1.2399999999999998e+25,
+      "release_year": "2026",
+      "score_pct": 90.1,
+      "base_model": "mistral-large-4-0-oss"
+    },
+    {
+      "training_compute_flop": 2e+25,
+      "release_year": "2026",
+      "score_pct": 94.2,
+      "base_model": "kimi-k3.1-pro-together"
+    },
+    {
+      "training_compute_flop": 2e+25,
+      "release_year": "2026",
+      "score_pct": 93.1,
+      "base_model": "kimi-k3"
+    },
+    {
+      "training_compute_flop": 9.400000000000001e+26,
+      "release_year": "2026",
+      "score_pct": 95.8,
+      "base_model": "gpt-6-astra"
+    }
+  ]
+}

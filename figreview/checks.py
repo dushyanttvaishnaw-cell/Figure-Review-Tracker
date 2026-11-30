@@ -21,7 +21,7 @@ def _key(row, keys):
     return tuple(float(row[k]) if isinstance(row[k], (int, float)) else str(row[k]) for k in keys)
 
 
-def compare_values(plotted, source, keys, values, decimals):
+def compare_values(plotted, source, keys, values, decimals, row_label=None):
     """Every plotted value must equal the source value at the stated precision; no rows may be missing or extra."""
     out, tol = [], 0.5 * 10 ** (-decimals) + 1e-9
     src = {_key(r, keys): r for r in source.to_dict("records")}
@@ -43,7 +43,9 @@ def compare_values(plotted, source, keys, values, decimals):
                                    {"row": label, "column": v, "chart": a, "source": b}))
     for k, r in src.items():
         if k not in seen:
-            label = ", ".join(str(r[x]) for x in keys)
+            label = ", ".join(str(r[x]) for x in keys if not (row_label and x != keys[0]))
+            if row_label:
+                label += f" ({r[row_label]})"
             out.append(Finding("missing_row", "blocker", f"The source file has {label}, but it is not in the chart.",
                                f"Should {label} be in the chart? If it was left out on purpose, can we say why in the caption?",
                                {"row": label}))
@@ -83,6 +85,11 @@ def check_claims(claims, source):
             wrong = df[df[c["column"]] <= c["threshold"]]
             ok = wrong.empty
             detail = f"{len(wrong)} of {len(df)} values are at or below {c['threshold']}, lowest is {df[c['column']].min():g}"
+        elif t == "increasing":
+            bad = [k for k, s in df.sort_values(c["order_by"]).groupby(c["group_by"])
+                   if not s[c["column"]].is_monotonic_increasing or s[c["column"]].duplicated().any()]
+            ok = not bad
+            detail = f"not rising every step for: {', '.join(map(str, bad))}"
         elif t == "all_less":
             wrong = df[df[c["column"]] >= df[c["than"]]]
             ok = wrong.empty
@@ -100,7 +107,8 @@ def check_labels(fig):
     out = []
     if not fig.get("title"):
         out.append(Finding("title", "blocker", "The figure has no title.", "What is the one-line takeaway for the title?"))
-    for key in ("x_label", "y_label"):
+    keys = ("y_label",) if fig.get("type") == "heatmap" else ("x_label", "y_label")  # heatmaps label rows/columns directly
+    for key in keys:
         text = fig.get(key) or ""
         if not text:
             out.append(Finding("label", "blocker", f"The {key.replace('_', ' ')} is missing.", f"What should the {key.replace('_', ' ')} say?"))
@@ -114,8 +122,11 @@ def check_labels(fig):
 
 def review_figure(entry, fig, source):
     findings = check_labels(fig)
-    findings += compare_values(fig["plotted"], source, entry["keys"], entry["values"], entry.get("decimals", 1))
+    findings += compare_values(fig["plotted"], source, entry["keys"], entry["values"], entry.get("decimals", 1), entry.get("row_label"))
     findings += check_caption_numbers(fig.get("caption"), source, entry["values"], entry.get("decimals", 1),
                                       entry.get("caption_allow", ()))
-    findings += check_claims(entry.get("claims"), source)
+    text = f"{fig.get('title') or ''} {fig.get('caption') or ''}".lower()
+    claims = [c for c in entry.get("claims") or []
+              if not c.get("only_if_stated") or c["text"].lower() in text]  # some claims are checked only when the figure makes them
+    findings += check_claims(claims, source)
     return findings

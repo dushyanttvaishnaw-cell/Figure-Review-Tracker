@@ -1,61 +1,78 @@
 # Figures in the report, who owns each one, and where it stands.
-# The review tool reads this, checks each submitted figure against its
-# source data, and updates the tracker + drafts feedback.
-report: Model Evaluation Report (example)
+# The review checks each submitted figure against its source data (data/figures/,
+# built from Epoch AI's benchmark files in data/epoch/), updates the tracker and
+# drafts feedback. Owners are placeholder names.
+report: AI Benchmark Progress Report
 reviewer: Bee
 follow_up_after_days: 3
 
 figures:
-  - id: benchmark_accuracy
+  - id: fig1_scores_with_ci
     owner: Priya N.
     status: in_review
-    due: 2026-12-02
-    last_contact: 2026-11-20
-    source: data/benchmark_scores.csv
-    submitted: submissions/benchmark_accuracy.json
+    due: 2026-12-04
+    last_contact: 2026-11-24
+    source: data/figures/fig1_scores_with_ci.csv
+    submitted: submissions/fig1_scores_with_ci.json
     keys: [model, benchmark]
     values: [score_pct, ci_low_pct, ci_high_pct]
     decimals: 1
-    caption_allow: [95]          # "95% confidence intervals" is a method, not a data value
+    caption_allow: [95, 96]       # "95% intervals" is a method; "above 96%" is a threshold
     claims:
-      - {type: max, column: score_pct, group_by: benchmark, entity_col: model, entity: Model E,
-         text: "Model E scores highest on every suite"}
+      - {type: max, column: score_pct, group_by: benchmark, entity_col: model, entity: GPT-5 (high),
+         text: "GPT-5 (high) scores highest of these five models on all three tests"}
 
-  - id: compute_scaling
+  - id: fig2_frontier_over_time
     owner: Sam K.
     status: in_review
-    due: 2026-11-27
-    last_contact: 2026-11-24
-    source: data/scaling.csv
-    submitted: submissions/compute_scaling.json
-    keys: [family, training_compute_flop]
-    values: [score_pct]
+    due: 2026-12-01
+    last_contact: 2026-11-27
+    source: data/figures/fig2_frontier_over_time.csv
+    submitted: submissions/fig2_frontier_over_time.json
+    keys: [organization, release_year]
+    row_label: release_date        # shown in messages instead of the decimal year
+    values: [best_score_pct]
     decimals: 1
+    caption_allow: [25]           # random-guessing baseline
 
-  - id: refusal_heatmap
+  - id: fig3_compute_vs_score
     owner: Priya N.
     status: needs_changes
     due: 2026-12-04
-    last_contact: 2026-11-18
-    source: data/refusal_rates.csv
-    submitted: submissions/refusal_heatmap.json
-    keys: [category, model]
-    values: [refusal_rate_pct]
+    last_contact: 2026-11-20
+    source: data/figures/fig3_compute_vs_score.csv
+    submitted: submissions/fig3_compute_vs_score.json
+    keys: [base_model]
+    values: [training_compute_flop, score_pct]
     decimals: 1
     claims:
-      - {type: all_above, column: refusal_rate_pct, filter: {model: Model E}, threshold: 95,
-         text: "Model E refused over 95% of requests in every category"}
+      - {type: all_above, column: score_pct, filter: {release_year: 2026}, threshold: 90,
+         text: "Every 2026 model scored above 90%", only_if_stated: true}
 
-  - id: jailbreak_mitigation
+  - id: fig4_best_by_org_year
     owner: Alex R.
     status: in_review
-    due: 2026-12-06
-    last_contact: 2026-11-23
-    source: data/jailbreak_mitigation.csv
-    submitted: submissions/jailbreak_mitigation.json
-    keys: [model]
-    values: [before_pct, after_pct]
+    due: 2026-12-08
+    last_contact: 2026-11-27
+    source: data/figures/fig4_best_by_org_year.csv
+    submitted: submissions/fig4_best_by_org_year.json
+    keys: [organization, year]
+    values: [best_score_pct]
     decimals: 1
     claims:
-      - {type: all_less, column: after_pct, than: before_pct,
-         text: "The mitigation cut jailbreak success for every model"}
+      - {type: increasing, column: best_score_pct, group_by: organization, order_by: year,
+         text: "Every company's best GPQA Diamond score rose each year"}
+
+  - id: fig5_reasoning_effort
+    owner: Alex R.
+    status: in_review
+    due: 2026-12-08
+    last_contact: 2026-11-28
+    source: data/figures/fig5_reasoning_effort.csv
+    submitted: submissions/fig5_reasoning_effort.json
+    keys: [model]
+    values: [low_effort_pct, high_effort_pct]
+    decimals: 1
+    claims:
+      - {type: all_less, column: low_effort_pct, than: high_effort_pct,
+         text: "More reasoning raised AIME scores for every model"}

@@ -1,0 +1,117 @@
+{
+  "id": "fig4_best_by_org_year",
+  "type": "heatmap",
+  "number": 4,
+  "title": "Every company's best GPQA Diamond score rose each year",
+  "caption": "Figure 4. Highest GPQA Diamond score among each company's models released in that calendar year. 2026 covers releases through November 20, 2026.",
+  "x_label": null,
+  "y_label": "Best score that year (%)",
+  "source_file": "data/figures/fig4_best_by_org_year.csv",
+  "plotted": [
+    {
+      "organization": "OpenAI",
+      "year": 2024,
+      "best_score_pct": 76.8
+    },
+    {
+      "organization": "OpenAI",
+      "year": 2025,
+      "best_score_pct": 91.4
+    },
+    {
+      "organization": "OpenAI",
+      "year": 2026,
+      "best_score_pct": 96.8
+    },
+    {
+      "organization": "Google DeepMind",
+      "year": 2024,
+      "best_score_pct": 57.2
+    },
+    {
+      "organization": "Google DeepMind",
+      "year": 2025,
+      "best_score_pct": 92.6
+    },
+    {
+      "organization": "Google DeepMind",
+      "year": 2026,
+      "best_score_pct": 96.8
+    },
+    {
+      "organization": "Anthropic",
+      "year": 2024,
+      "best_score_pct": 55.3
+    },
+    {
+      "organization": "Anthropic",
+      "year": 2025,
+      "best_score_pct": 86.1
+    },
+    {
+      "organization": "Anthropic",
+      "year": 2026,
+      "best_score_pct": 96.0
+    },
+    {
+      "organization": "xAI",
+      "year": 2024,
+      "best_score_pct": 53.8
+    },
+    {
+      "organization": "xAI",
+      "year": 2025,
+      "best_score_pct": 87.0
+    },
+    {
+      "organization": "xAI",
+      "year": 2026,
+      "best_score_pct": 94.0
+    },
+    {
+      "organization": "Alibaba",
+      "year": 2024,
+      "best_score_pct": 49.2
+    },
+    {
+      "organization": "Alibaba",
+      "year": 2025,
+      "best_score_pct": 80.0
+    },
+    {
+      "organization": "Alibaba",
+      "year": 2026,
+      "best_score_pct": 94.0
+    },
+    {
+      "organization": "DeepSeek",
+      "year": 2024,
+      "best_score_pct": 56.5
+    },
+    {
+      "organization": "DeepSeek",
+      "year": 2025,
+      "best_score_pct": 83.4
+    },
+    {
+      "organization": "DeepSeek",
+      "year": 2026,
+      "best_score_pct": 93.2
+    },
+    {
+      "organization": "Meta AI",
+      "year": 2024,
+      "best_score_pct": 50.9
+    },
+    {
+      "organization": "Meta AI",
+      "year": 2025,
+      "best_score_pct": 67.0
+    },
+    {
+      "organization": "Meta AI",
+      "year": 2026,
+      "best_score_pct": 89.8
+    }
+  ]
+}

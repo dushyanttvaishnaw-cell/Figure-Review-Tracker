@@ -1,0 +1,332 @@
+{
+  "id": "fig2_frontier_over_time",
+  "type": "line",
+  "number": 2,
+  "title": "Five labs' best GPQA Diamond scores ended 2026 within 4 points",
+  "caption": "Figure 2. Each line is a company's best GPQA Diamond score among the models it had released by that date, from January 2024 to November 2026, for five major AI companies. GPQA Diamond is a set of graduate-level science questions with four answer choices, so random guessing scores 25%.",
+  "x_label": "Model release date (year)",
+  "y_label": "Best score to date",
+  "source_file": "data/figures/fig2_frontier_over_time.csv",
+  "plotted": [
+    {
+      "release_year": 2024.0,
+      "organization": "OpenAI",
+      "best_score_pct": 42.4
+    },
+    {
+      "release_year": 2024.271,
+      "organization": "OpenAI",
+      "best_score_pct": 46.6
+    },
+    {
+      "release_year": 2024.364,
+      "organization": "OpenAI",
+      "best_score_pct": 48.9
+    },
+    {
+      "release_year": 2024.597,
+      "organization": "OpenAI",
+      "best_score_pct": 49.2
+    },
+    {
+      "release_year": 2024.698,
+      "organization": "OpenAI",
+      "best_score_pct": 62.4
+    },
+    {
+      "release_year": 2024.961,
+      "organization": "OpenAI",
+      "best_score_pct": 76.8
+    },
+    {
+      "release_year": 2025.082,
+      "organization": "OpenAI",
+      "best_score_pct": 77.0
+    },
+    {
+      "release_year": 2025.287,
+      "organization": "OpenAI",
+      "best_score_pct": 81.8
+    },
+    {
+      "release_year": 2025.597,
+      "organization": "OpenAI",
+      "best_score_pct": 86.2
+    },
+    {
+      "release_year": 2025.865,
+      "organization": "OpenAI",
+      "best_score_pct": 87.6
+    },
+    {
+      "release_year": 2025.942,
+      "organization": "OpenAI",
+      "best_score_pct": 91.4
+    },
+    {
+      "release_year": 2026.172,
+      "organization": "OpenAI",
+      "best_score_pct": 94.6
+    },
+    {
+      "release_year": 2026.671,
+      "organization": "OpenAI",
+      "best_score_pct": 95.8
+    },
+    {
+      "release_year": 2026.876,
+      "organization": "OpenAI",
+      "best_score_pct": 96.8
+    },
+    {
+      "release_year": 2024.0,
+      "organization": "Google DeepMind",
+      "best_score_pct": 34.0
+    },
+    {
+      "release_year": 2024.367,
+      "organization": "Google DeepMind",
+      "best_score_pct": 45.9
+    },
+    {
+      "release_year": 2024.731,
+      "organization": "Google DeepMind",
+      "best_score_pct": 57.2
+    },
+    {
+      "release_year": 2025.096,
+      "organization": "Google DeepMind",
+      "best_score_pct": 65.7
+    },
+    {
+      "release_year": 2025.227,
+      "organization": "Google DeepMind",
+      "best_score_pct": 83.8
+    },
+    {
+      "release_year": 2025.424,
+      "organization": "Google DeepMind",
+      "best_score_pct": 84.9
+    },
+    {
+      "release_year": 2025.457,
+      "organization": "Google DeepMind",
+      "best_score_pct": 85.3
+    },
+    {
+      "release_year": 2025.879,
+      "organization": "Google DeepMind",
+      "best_score_pct": 92.6
+    },
+    {
+      "release_year": 2026.134,
+      "organization": "Google DeepMind",
+      "best_score_pct": 94.4
+    },
+    {
+      "release_year": 2026.613,
+      "organization": "Google DeepMind",
+      "best_score_pct": 94.8
+    },
+    {
+      "release_year": 2026.668,
+      "organization": "Google DeepMind",
+      "best_score_pct": 95.4
+    },
+    {
+      "release_year": 2026.78,
+      "organization": "Google DeepMind",
+      "best_score_pct": 96.4
+    },
+    {
+      "release_year": 2026.857,
+      "organization": "Google DeepMind",
+      "best_score_pct": 96.5
+    },
+    {
+      "release_year": 2026.862,
+      "organization": "Google DeepMind",
+      "best_score_pct": 96.8
+    },
+    {
+      "release_year": 2024.0,
+      "organization": "Anthropic",
+      "best_score_pct": 34.7
+    },
+    {
+      "release_year": 2024.162,
+      "organization": "Anthropic",
+      "best_score_pct": 47.2
+    },
+    {
+      "release_year": 2024.468,
+      "organization": "Anthropic",
+      "best_score_pct": 54.0
+    },
+    {
+      "release_year": 2024.808,
+      "organization": "Anthropic",
+      "best_score_pct": 55.3
+    },
+    {
+      "release_year": 2025.148,
+      "organization": "Anthropic",
+      "best_score_pct": 79.7
+    },
+    {
+      "release_year": 2025.895,
+      "organization": "Anthropic",
+      "best_score_pct": 86.1
+    },
+    {
+      "release_year": 2026.096,
+      "organization": "Anthropic",
+      "best_score_pct": 90.5
+    },
+    {
+      "release_year": 2026.402,
+      "organization": "Anthropic",
+      "best_score_pct": 91.0
+    },
+    {
+      "release_year": 2026.435,
+      "organization": "Anthropic",
+      "best_score_pct": 93.9
+    },
+    {
+      "release_year": 2026.723,
+      "organization": "Anthropic",
+      "best_score_pct": 94.1
+    },
+    {
+      "release_year": 2026.739,
+      "organization": "Anthropic",
+      "best_score_pct": 95.6
+    },
+    {
+      "release_year": 2026.854,
+      "organization": "Anthropic",
+      "best_score_pct": 96.0
+    },
+    {
+      "release_year": 2024.093,
+      "organization": "Alibaba",
+      "best_score_pct": 28.8
+    },
+    {
+      "release_year": 2024.255,
+      "organization": "Alibaba",
+      "best_score_pct": 30.7
+    },
+    {
+      "release_year": 2024.433,
+      "organization": "Alibaba",
+      "best_score_pct": 40.8
+    },
+    {
+      "release_year": 2024.712,
+      "organization": "Alibaba",
+      "best_score_pct": 46.1
+    },
+    {
+      "release_year": 2024.717,
+      "organization": "Alibaba",
+      "best_score_pct": 49.1
+    },
+    {
+      "release_year": 2025.066,
+      "organization": "Alibaba",
+      "best_score_pct": 56.1
+    },
+    {
+      "release_year": 2025.172,
+      "organization": "Alibaba",
+      "best_score_pct": 65.3
+    },
+    {
+      "release_year": 2025.266,
+      "organization": "Alibaba",
+      "best_score_pct": 65.4
+    },
+    {
+      "release_year": 2025.323,
+      "organization": "Alibaba",
+      "best_score_pct": 70.7
+    },
+    {
+      "release_year": 2025.561,
+      "organization": "Alibaba",
+      "best_score_pct": 80.0
+    },
+    {
+      "release_year": 2026.118,
+      "organization": "Alibaba",
+      "best_score_pct": 86.4
+    },
+    {
+      "release_year": 2026.244,
+      "organization": "Alibaba",
+      "best_score_pct": 88.4
+    },
+    {
+      "release_year": 2026.378,
+      "organization": "Alibaba",
+      "best_score_pct": 90.9
+    },
+    {
+      "release_year": 2026.583,
+      "organization": "Alibaba",
+      "best_score_pct": 92.7
+    },
+    {
+      "release_year": 2026.873,
+      "organization": "Alibaba",
+      "best_score_pct": 94.0
+    },
+    {
+      "release_year": 2024.0,
+      "organization": "DeepSeek",
+      "best_score_pct": 24.6
+    },
+    {
+      "release_year": 2024.986,
+      "organization": "DeepSeek",
+      "best_score_pct": 56.5
+    },
+    {
+      "release_year": 2025.052,
+      "organization": "DeepSeek",
+      "best_score_pct": 71.7
+    },
+    {
+      "release_year": 2025.402,
+      "organization": "DeepSeek",
+      "best_score_pct": 76.3
+    },
+    {
+      "release_year": 2025.914,
+      "organization": "DeepSeek",
+      "best_score_pct": 83.4
+    },
+    {
+      "release_year": 2026.309,
+      "organization": "DeepSeek",
+      "best_score_pct": 90.9
+    },
+    {
+      "release_year": 2026.578,
+      "organization": "DeepSeek",
+      "best_score_pct": 91.0
+    },
+    {
+      "release_year": 2026.613,
+      "organization": "DeepSeek",
+      "best_score_pct": 91.7
+    },
+    {
+      "release_year": 2026.791,
+      "organization": "DeepSeek",
+      "best_score_pct": 93.2
+    }
+  ]
+}

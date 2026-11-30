@@ -1,0 +1,117 @@
+{
+  "id": "fig1_scores_with_ci",
+  "type": "bar_ci",
+  "number": 1,
+  "title": "GPT-5 (high) scores highest of these five models on all three tests",
+  "caption": "Figure 1. Accuracy of five reasoning models released in 2025 on three tests run by Epoch AI. Error bars are 95% intervals (score plus or minus 1.96 standard errors, as reported by Epoch AI). On MATH Level 5, four of the five models score above 96%, so the test barely separates them; OTIS Mock AIME has wider intervals because it has far fewer questions.",
+  "x_label": "Benchmark (Epoch AI run)",
+  "y_label": "Accuracy (%)",
+  "source_file": "data/figures/fig1_scores_with_ci.csv",
+  "plotted": [
+    {
+      "benchmark": "GPQA Diamond",
+      "model": "GPT-5 (high)",
+      "score_pct": 82.6,
+      "ci_low_pct": 82.1,
+      "ci_high_pct": 90.2
+    },
+    {
+      "benchmark": "MATH Level 5",
+      "model": "GPT-5 (high)",
+      "score_pct": 98.1,
+      "ci_low_pct": 97.5,
+      "ci_high_pct": 98.8
+    },
+    {
+      "benchmark": "OTIS Mock AIME",
+      "model": "GPT-5 (high)",
+      "score_pct": 91.4,
+      "ci_low_pct": 84.2,
+      "ci_high_pct": 98.6
+    },
+    {
+      "benchmark": "GPQA Diamond",
+      "model": "Claude Sonnet 4.5 (32K)",
+      "score_pct": 81.7,
+      "ci_low_pct": 76.3,
+      "ci_high_pct": 87.1
+    },
+    {
+      "benchmark": "MATH Level 5",
+      "model": "Claude Sonnet 4.5 (32K)",
+      "score_pct": 97.7,
+      "ci_low_pct": 96.9,
+      "ci_high_pct": 98.5
+    },
+    {
+      "benchmark": "OTIS Mock AIME",
+      "model": "Claude Sonnet 4.5 (32K)",
+      "score_pct": 77.8,
+      "ci_low_pct": 65.5,
+      "ci_high_pct": 90.1
+    },
+    {
+      "benchmark": "GPQA Diamond",
+      "model": "Qwen3-Max",
+      "score_pct": 72.6,
+      "ci_low_pct": 67.2,
+      "ci_high_pct": 78.0
+    },
+    {
+      "benchmark": "MATH Level 5",
+      "model": "Qwen3-Max",
+      "score_pct": 97.1,
+      "ci_low_pct": 96.3,
+      "ci_high_pct": 98.0
+    },
+    {
+      "benchmark": "OTIS Mock AIME",
+      "model": "Qwen3-Max",
+      "score_pct": 73.3,
+      "ci_low_pct": 61.7,
+      "ci_high_pct": 84.9
+    },
+    {
+      "benchmark": "GPQA Diamond",
+      "model": "DeepSeek-R1 (May 2025)",
+      "score_pct": 76.3,
+      "ci_low_pct": 71.6,
+      "ci_high_pct": 81.0
+    },
+    {
+      "benchmark": "MATH Level 5",
+      "model": "DeepSeek-R1 (May 2025)",
+      "score_pct": 96.6,
+      "ci_low_pct": 95.8,
+      "ci_high_pct": 97.5
+    },
+    {
+      "benchmark": "OTIS Mock AIME",
+      "model": "DeepSeek-R1 (May 2025)",
+      "score_pct": 66.4,
+      "ci_low_pct": 56.8,
+      "ci_high_pct": 76.0
+    },
+    {
+      "benchmark": "GPQA Diamond",
+      "model": "Grok 3 Mini (high)",
+      "score_pct": 75.5,
+      "ci_low_pct": 70.1,
+      "ci_high_pct": 80.9
+    },
+    {
+      "benchmark": "MATH Level 5",
+      "model": "Grok 3 Mini (high)",
+      "score_pct": 88.1,
+      "ci_low_pct": 86.3,
+      "ci_high_pct": 89.8
+    },
+    {
+      "benchmark": "OTIS Mock AIME",
+      "model": "Grok 3 Mini (high)",
+      "score_pct": 77.8,
+      "ci_low_pct": 65.5,
+      "ci_high_pct": 90.1
+    }
+  ]
+}
